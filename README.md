@@ -1,34 +1,32 @@
 # Hi, I'm Bry.
 
-**Senior Technology Lead · Pasig City, Philippines**
+**IT Manager · Pasig City, Philippines**
 
-I translate product and operational needs into technical direction and lead delivery across fintech platforms, payment systems, internal tools, and artificial intelligence (AI) products.
+I lead IT teams and build software that improves how people work. As Interim Junior Technology Manager at Payreto, I lead IT Solutions and Helpdesk. I set priorities for application releases and user support, coach staff, and help leadership weigh what to build or buy. I work with the Infrastructure Lead on security controls, disaster recovery, and audit readiness.
 
-At Payreto, I work across product discovery, architecture, and engineering delivery. My background in payment operations keeps me close to the practical side: how systems integrate, how they fail, and what teams need to keep them running.
+I have 10+ years of experience across technical support, payments, and software delivery. I still build web applications and automate the manual work that gets in people's way.
 
-[Portfolio & selected work](https://www.bryisdoinghisbest.com/) · [Resume](https://www.bryisdoinghisbest.com/Bryan-Olandres-Resume.pdf) · [Get in touch](mailto:bryan.olandres.6247@gmail.com)
+[Portfolio](https://www.bryisdoinghisbest.com/) · [Selected work](https://www.bryisdoinghisbest.com/#work) · [Resume](https://www.bryisdoinghisbest.com/Bryan-Olandres-Resume.pdf) · [Get in touch](mailto:bryan.olandres.6247@gmail.com)
+
+## Selected work
+
+- **Recruitment reporting:** Led engineering delivery for an internal platform that helped recruiters track interviews and see where candidates came from.
+- **Payment file automation:** Worked with Operations to automate hourly transfers from four payment gateways to Google Cloud Storage using Python on DigitalOcean.
+- **Corporate payouts:** Led delivery of a disbursement application spanning multiple ledgers, guiding code reviews, integration testing, and releases.
+- **Artificial intelligence (AI) evaluation:** Briefed leadership on adding AI to the company wiki and evaluated vendor and open-source options for a voice and chat assistant.
 
 ## Broad enough to lead. Close enough to review.
 
-- **Technical direction:** system design, integration choices, security practices, and vendor evaluation.
-- **Delivery & people:** Scrum, prioritization, stakeholder alignment, code review, and developer mentorship.
-- **Payments & operations:** payment gateways, transaction workflows, integration testing, and production troubleshooting.
-- **AI product work:** feasibility assessments, voice and chatbot architecture, open-source evaluation, and governance.
-
-## Tools I work with
-
-| Area | Technologies |
+| Area | Tools I work with |
 | --- | --- |
 | Languages | Python, TypeScript, Go |
-| Backend | FastAPI, Flask, Django, Hono |
-| Frontend | Vue.js, Nuxt.js |
-| Data | PostgreSQL, MySQL, Drizzle ORM (object-relational mapping) |
-| Operations | DigitalOcean, test automation, continuous integration and delivery |
+| Backend | Laravel, FastAPI, Flask, Django, Hono |
+| Frontend | React, Next.js, Vue.js, Nuxt.js |
+| Data | PostgreSQL, MySQL, Drizzle (object-relational mapping) |
+| Operations | DigitalOcean, Docker, Google Cloud Storage, Cloudflare, GitHub, test automation, continuous integration and delivery |
 
 ## The less formal side
 
-I still like making small, random projects: bots, automation, web tools, and whatever has my attention next. This is where that side of the work lives.
+I use GitHub for the small things I build out of curiosity: bots, automation, web tools, and whatever has my attention next.
 
-For my professional experience and selected initiatives, head to [bryisdoinghisbest.com](https://www.bryisdoinghisbest.com/#work). For the experiments, browse the repositories below.
-
-*Doing my best. Shipping what I learn.*
+_Doing my best. Shipping what I learn._
